@@ -1,0 +1,10 @@
+#define IDD_ALARM 1000
+#define IDC_E_LEVEL 1001
+#define IDC_E_SPIN 1002
+#define IDC_E_TONE 1003
+#define IDC_E_BROWSE 1004
+#define IDC_E_DEFAULT 1005
+#define IDC_E_PREVIEW 1006
+#define IDC_E_MULTI 1007
+#define IDC_E_CLICKS 1008
+#define IDC_E_CSPIN 1009

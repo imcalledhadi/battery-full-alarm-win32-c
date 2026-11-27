@@ -1,0 +1,49 @@
+#include <windows.h>
+#include "ids.h"
+1 ICON "app.ico"
+1 24 "app.manifest"
+IDD_ALARM DIALOGEX 0, 0, 270, 164
+STYLE DS_MODALFRAME | DS_SHELLFONT | DS_CENTER | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Alarm"
+FONT 9, "Segoe UI", 400, 0, 1
+BEGIN
+    LTEXT "Alarm at (%):", -1, 10, 15, 90, 10
+    EDITTEXT IDC_E_LEVEL, 104, 12, 40, 14, ES_NUMBER | ES_AUTOHSCROLL
+    CONTROL "", IDC_E_SPIN, "msctls_updown32", WS_CHILD | WS_VISIBLE | 0xB6, 0, 0, 0, 0
+    LTEXT "Ringtone:", -1, 10, 38, 90, 10
+    EDITTEXT IDC_E_TONE, 10, 50, 250, 14, ES_AUTOHSCROLL | ES_READONLY
+    PUSHBUTTON "Browse...", IDC_E_BROWSE, 10, 72, 60, 16
+    PUSHBUTTON "Built-in siren", IDC_E_DEFAULT, 76, 72, 66, 16
+    PUSHBUTTON "Preview", IDC_E_PREVIEW, 148, 72, 50, 16
+    AUTOCHECKBOX "Require several clicks on STOP to silence this alarm", IDC_E_MULTI, 10, 98, 250, 12
+    LTEXT "Number of clicks:", -1, 24, 117, 80, 10
+    EDITTEXT IDC_E_CLICKS, 104, 114, 40, 14, ES_NUMBER | ES_AUTOHSCROLL
+    CONTROL "", IDC_E_CSPIN, "msctls_updown32", WS_CHILD | WS_VISIBLE | 0xB6, 0, 0, 0, 0
+    DEFPUSHBUTTON "OK", IDOK, 154, 144, 50, 14
+    PUSHBUTTON "Cancel", IDCANCEL, 210, 144, 50, 14
+END
+1 VERSIONINFO
+FILEVERSION 1,5,0,0
+PRODUCTVERSION 1,5,0,0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "CompanyName", "Abdul Hadi"
+            VALUE "FileDescription", "Battery Full Alarm"
+            VALUE "FileVersion", "1.5.0.0"
+            VALUE "InternalName", "BatteryFullAlarm"
+            VALUE "LegalCopyright", "Copyright (C) 2026 Abdul Hadi"
+            VALUE "OriginalFilename", "BatteryFullAlarm.exe"
+            VALUE "ProductName", "Battery Full Alarm"
+            VALUE "ProductVersion", "1.5.0.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END
