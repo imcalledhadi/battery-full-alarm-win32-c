@@ -20,4 +20,4 @@ Run `build.bat` from a Windows C compiler environment (MinGW/MSVC) to compile `m
 
 ## 👤 Author
 
-- **Muhammad Abdul Hadi** - [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
+- **Muhammad Abdul Hadi** - [Portfolio](https://abdulhadi-portfolio.web.app/) · [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
