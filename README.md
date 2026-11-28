@@ -18,6 +18,12 @@ A lightweight **native Windows desktop utility** written in **C (Win32 API)** th
 
 Run `build.bat` from a Windows C compiler environment (MinGW/MSVC) to compile `main.c` and resources (`app.rc`).
 
+## 🖼️ Screenshots
+
+| Main Window | Settings / Alert |
+| :---: | :---: |
+| ![Main](screenshots/Screenshot%202026-11-28%20195602.png) | ![Settings](screenshots/Screenshot%202026-11-28%20195611.png) |
+
 ## 👤 Author
 
 - **Muhammad Abdul Hadi** - [Portfolio](https://abdulhadi-portfolio.web.app/) · [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
